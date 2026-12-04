@@ -1,0 +1,36 @@
+{
+  "instruments": [
+    {
+      "id": "Tenor",
+      "lengthMm": 620,
+      "widthMm": 230,
+      "heightMm": 105,
+      "paddingMm": 5,
+      "canQuarterTurn": true
+    },
+    {
+      "id": "Pocket",
+      "lengthMm": 260,
+      "widthMm": 95,
+      "heightMm": 48,
+      "paddingMm": 5,
+      "canQuarterTurn": false
+    },
+    {
+      "id": "Reed",
+      "lengthMm": 900,
+      "widthMm": 250,
+      "heightMm": 150,
+      "paddingMm": 5,
+      "canQuarterTurn": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "Broken",
+      "lengthMm": 200,
+      "widthMm": 100,
+      "heightMm": 0
+    }
+  ]
+}

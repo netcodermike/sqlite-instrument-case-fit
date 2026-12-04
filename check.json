@@ -1,0 +1,70 @@
+{
+  "command": [
+    "{python}",
+    "app.py"
+  ],
+  "sample": "sample.json",
+  "invalid": "invalid.json",
+  "expected": [
+    [
+      "Pocket",
+      [
+        [
+          "Small",
+          false,
+          [
+            10,
+            5,
+            7
+          ]
+        ],
+        [
+          "Shallow",
+          false,
+          [
+            390,
+            145,
+            56
+          ]
+        ],
+        [
+          "Long",
+          false,
+          [
+            370,
+            150,
+            62
+          ]
+        ]
+      ]
+    ],
+    [
+      "Reed",
+      []
+    ],
+    [
+      "Tenor",
+      [
+        [
+          "Crosswise",
+          true,
+          [
+            12,
+            5,
+            3
+          ]
+        ],
+        [
+          "Long",
+          false,
+          [
+            10,
+            15,
+            5
+          ]
+        ]
+      ]
+    ]
+  ],
+  "arguments": []
+}
